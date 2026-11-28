@@ -32,7 +32,7 @@ ht-degree: 0%
 * ページ、サーバー、サイトマップから日付信号を読み取り、技術的な再公開を無視する方法
 * 公開時とは別に、推奨事項を確認し、ソースからAEM オーサーにデプロイする方法
 
->[!VIDEO](https://video.tv.adobe.com/v/3508688/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508689/?captions=jpn&learn=on){transcript=true}
 
 >[!NOTE]
 >現在、コンテンツの鮮度は、ブログの数が10,000 ページ未満のコマースサイトを対象としています。ソースで書き換えをデプロイするには、適格なAEM as a Cloud Serviceサイトが必要です。
